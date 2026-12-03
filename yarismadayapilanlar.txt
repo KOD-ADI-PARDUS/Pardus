@@ -1,97 +1,195 @@
-PARDUS HATA YAKALAMA / ÖNERİ KATEGORİSİ
-TEKNOFEST yarışmaları - dereceye girenler ve kamuya açık proje bilgileri
+PARDUS HATA YAKALAMA / ONERI KATEGORISI
+TEKNOFEST yarismalari - dereceye girenler, yaptiklari ve kaynaklar
+Arastirma tarihi: 3 Aralik 2026
 
-Kapsam notu:
-Aşağıdaki listede her yıl hata yakalama/öneri kategorisinde ilk 3'e girenler var.
-Geliştirme kategorisi bilerek dahil edilmedi. Resmî sonuç sayfaları genellikle
-katılımcıların tek tek hata raporlarını açıklamıyor; bilgi bulunmayan yerlerde
-içerik tahmin edilmedi ve "kamuya açık değil" diye belirtildi.
+ONEMLI OKUMA NOTU
+TEKNOFEST/TUBITAK sonuc duyurulari genelde derece listesini yayinliyor;
+yarismacilarin tek tek hata raporlarini veya kapali destek taleplerini
+yayinlamiyor. Bu nedenle asagida "Kamuya acik kaynakta bulunamadi" yazan
+yerlerde kisinin ne yaptigi tahmin edilmedi. Bazi yarismacilar deneyimlerini
+blog yazisinda anlatiyor; bu ayrintilar raporladiklari her bir hata basligi
+demek degil. Ozellikle birden fazla yilda derece alan kisilerin, bir yil icin
+anlattigi katkilar diger yilki basvuruya otomatik olarak atfedilmedi.
 
-2021
-1. Fatma Hatipoğlu
-2. Süleyman Poyraz
+YARISMANIN KAPSAMI VE BASARI KRITERI
+Hata yakalama/oneride katilimcilar Pardus ve belirtilen Pardus uygulamalarini
+test edip hata veya iyilestirme onerilerini raporluyor. Iyi rapor; yeniden
+olusturulabilir adimlar, acik tanim, kanit (or. ekran goruntusu/video),
+onem derecesi ve uygulanabilir cozum/onerisi icermeli. Kod yamasi sunmak
+artiya puan getirebiliyor; ancak bu kategori gelistirme kategorisinden ayri.
+Kaynak: https://gonullu.pardus.org.tr/yarismalar/teknofest-pardus-hata-yakalama-ve-oneri-yarismasi/
+
+2021 - PARDUS 21
+Dereceler:
+1. Fatma Hatipoglu
+2. Suleyman Poyraz
 3. Muhammed Emin Tombak
-Ne yaptıkları: Pardus/TÜBİTAK duyurusuna göre dereceye girenler en kritik
-hataları bulan katılımcılardı. Kimin hangi hatayı bildirdiği veya çözümünün
-teknik ayrıntısı kamuya açık duyuruda belirtilmiyor.
-Kaynak: https://pardus.org.tr/teknofest-2021de-tubitak-ulakbim-pardus-standinda-neler-oldu/
-Resmî derece listesi: https://www.teknofest.org/en/competitions/pardus-suggestion-and-bug-finding-competition/
 
-2022
+Katilimcilar ne yapti?
+Pardus'un resmi topluluk yazisi bu uc kisinin yarismadaki bireysel raporlarini
+ve hangi hatayi kimin buldugunu aciklamiyor; yalnizca dereceye girenlerin en
+kritik hatalari tespit ettigini soyluyor. Dolayisiyla uc kisiye ozel hata
+basligi, uygulama adi veya yama atfetmek icin acik kaynakta kanit yok.
+
+Yarismadan genelde ne ciktigini biliyoruz: Pardus ekibi 187 talebi inceledi;
+46'si uygulanabilir/iyilestirmeye uygun bulundu. Bes talep acil olarak
+duzeltildi, 22 talep sonraki surumler icin iyilestirme listesine alindi,
+9 onemli talep icin cozum arastirmasi surdu, Pardus disi uygulamalarla ilgili
+10 talep ilgili uygulama gelistiricilerine iletildi. Tekrarlanan onerilerden
+biri fare imlec temasi seceneklerini gelistirmekti. Bunlar toplu sonuc
+verileridir; belirli kazananlara mal edilemez.
+
+Kaynaklar:
+Dereceler ve toplu sonuc: https://gonullu.pardus.org.tr/pardus-21-hata-yakalama-yarismasinda-one-cikanlar/
+Pardus duyurusu: https://pardus.org.tr/teknofest-2021de-tubitak-ulakbim-pardus-standinda-neler-oldu/
+Yarisma kosullari: https://gonullu.pardus.org.tr/pardus-21i-incele-oneride-bulun-hatayi-bul-odulu-kap/
+
+2022 - PARDUS 21
+Dereceler:
 1. Muhammet Halak
 2. Erdem Harputlugil
-3. Mahmut Asel Akyürek
-Ne yaptıkları: Resmî TEKNOFEST sayfası derece adlarını veriyor ancak bu üç
-katılımcının hangi hata/önerileri sunduğunu açıklamıyor. Yarışma formatı
-katılımcıların Pardus hatası ve önerisi raporlamasına dayanıyordu; bu bilgi,
-tek tek kişilerin ne raporladığını göstermiyor.
-Kaynak: https://www.teknofest.org/en/competitions/pardus-suggestion-and-bug-finding-competition/
-2022 yarışma süreci: https://gonullu.pardus.org.tr/pardus-21in-son-surumunu-incele-oneride-bulun-hatayi-bul-odulu-kap/
+3. Mahmut Asel Akyurek
 
-2023
-1. Asım Beşir Başdemir
-Ne yaptı: Pardus kaynak kodu/uygulamalarında performans sorunları için
-iyileştirmeler yaptığını ve eksik gördüğü Btrfs desteği üzerinde çalıştığını
-söyledi.
-Kaynak: https://www.aa.com.tr/tr/ayrimcilikhatti/ayrimcilik/teknofest-genclige-ben-de-yapabilirim-inancini-kazandiriyor/1816089
+Katilimcilar ne yapti?
+TEKNOFEST'in resmi sonuc listesi adlari ve siralamayi veriyor; kazananlarin
+tek tek hata/onerilerini, etkilenen uygulamalari veya yamalarini aciklamiyor.
+Buldugum kamuya acik kaynaklarda bu uc kisi icin yarismaya ozgu teknik
+rapor bulunamadi. Bu nedenle kisisel katkilarini ayrintilandirmak mumkun
+degil; baska yillardaki GitHub katkilarini bu yarismaya baglamadim.
 
-2. Mustafa Ekşi
-Ne yaptı: Pardus Güç Yöneticisi'ne pil seviyesi düşünce güç profilini
-değiştirme özelliği ekledi ve GitHub pull request'i açtı. Pardus Kalem'e
-ekran kaydı özelliği eklemek için de öneride/katkıda bulundu.
+Yarisma sureci: Pardus 21.2 uzerinden hata/iyilestirme talepleri verildi.
+Her katilimci en fazla 10 talep gonderebilir, bunlardan en az ikisi oneriydi;
+degerlendirmede her katilimcinin en yuksek puanli uc talebi dikkate alindi.
+Bu kurallar katilimcilarin gercekte hangi hata ve onerileri sundugunu
+gostermiyor.
+
+Kaynaklar:
+Resmi derece listesi: https://www.teknofest.org/en/competitions/pardus-suggestion-and-bug-finding-competition/
+2022 cagri ve kurallar: https://gonullu.pardus.org.tr/pardus-21in-son-surumunu-incele-oneride-bulun-hatayi-bul-odulu-kap/
+
+2023 - PARDUS 21.3
+Dereceler:
+1. Asim Besir Basdemir
+2. Mustafa Eksi
+3. Aliberk Sandikci
+
+1) Asim Besir Basdemir - birincilik
+- Kendi aciklamasina gore performans sorunlari icin ekleme/duzeltmeler yapti.
+- Pardus'un kurulum aracinda Btrfs dosya sistemi desteginin eksik oldugunu
+  dusunerek bunun uzerinde calisti.
+- Kendi deneyim yazisinda bu konulari sistem optimizasyonu ve kurulum
+  aracina dosya sistemi destegi ekleme olarak ozetliyor; yazida patch/PR
+  numarasi veya tek tek degisiklik listesi verilmiyor.
+Kaynaklar:
+Kendi deneyim yazisi: https://gonullu.pardus.org.tr/teknofest-pardus-hata-ayiklama-ve-oneri-yarismasi-seruvenim/
+Anadolu Ajansi roportaji: https://www.aa.com.tr/tr/ayrimcilikhatti/ayrimcilik/teknofest-genclige-ben-de-yapabilirim-inancini-kazandiriyor/1816089
+
+2) Mustafa Eksi - ikincilik
+- Pardus Guc Yoneticisi'nde pil seviyesi dusunce guc profilinin otomatik
+degismedigi davranisini eksik gordu ve pil durumuna gore profil degistirme
+ozelligini ekledi.
+- Pardus Kalem'deki ekran goruntusu alma ozelliginin bazen yeterli olmadigini,
+cunku yazinin sirasi/hareketin kaydinin onemli olabilecegini anlatti;
+uygulamaya ekran kaydi ozelligi eklemek icin katkida bulundu.
+- GitHub'da pull request acip ayrica Pardus talep sistemi uzerinden onerilerini
+iletti.
 Kaynak: https://gonullu.pardus.org.tr/pardus-hata-yakalama-ve-oneri-yarismasi-deneyimim/
 
-3. Aliberk Sandıkçı
-Ne yaptı: LiderAhenk sunucusu ve iki Ahenk istemcisi kurup test etti;
-4 hata ve 6 öneriyi raporladı. Hataları sanal makinede yeniden oluşturup
-ekran görüntüsü/video ile belgeledi ve GitHub pull request'leri açtı.
-Bildirdiği hataların tek tek teknik başlıkları yazıda sayılmıyor.
+3) Aliberk Sandikci - ucunculuk
+- Pardus'u kendi bilgisayarina kurup XFCE ile gunluk kullanimda test etti.
+- Ek test icin okul ortaminda bir Lider sunucusu ve iki Ahenk istemcisi
+kurup LiderAhenk alt projesini denedi.
+- Sonuc olarak 4 hata ve 6 oneriyi Pardus talep sistemine iletti. Hatlarini
+yeniden olusturmak icin temiz bir sanal makine kurdu; ekran goruntusu ve
+video ile kanit hazirladi, GitHub'da pull request de acti.
+- Blog yazisi hata basliklarini tek tek aciklamiyor; yalnizca hatalarin
+kritik olmadigini ama kullanici deneyimini etkiledigini soyluyor.
 Kaynak: https://gonullu.pardus.org.tr/teknofest-pardus-21-hata-yakalama-ve-oneri-yarismasi-deneyimlerim/
 
 2024
-1. Asım Beşir Başdemir
+Hata yakalama/oneride resmi TEKNOFEST sayfasinda listelenenler:
+1. Asim Besir Basdemir
 2. Leet Coderz
-3. Serhat Yapıcı
-Ne yaptıkları: TEKNOFEST'in resmî listesi dereceyi doğruluyor, ancak 2024
-başvurularındaki hata raporlarının/önerilerin teknik içeriği bu listede yok.
-Asım'ın Btrfs ve performans çalışmaları 2023 yarışması hakkındaki kendi
-açıklamasıdır; bunu 2024 başvurusuyla karıştırmamak gerekir.
-Kaynak: https://www.teknofest.org/en/competitions/pardus-suggestion-and-bug-finding-competition/
-Sonuç duyurusu: https://www.teknofest.org/tr/duyurular/pardus-hata-yakalama-ve-oneri-yarismasi-kazanan-takimlar-aciklandi/
+3. Serhat Yapici
+
+Katilimcilar ne yapti?
+Resmi sonuc duyurusu siralamayi acikliyor ancak bireysel raporlarin veya
+takimlarin teknik icerigini vermiyor. Buldugum acik kaynaklarda Leet Coderz'in
+hangi Pardus sorununu raporladigi ya da Serhat Yapici'nin 2024 basvurusunda
+hangi bulgulari sundugu aciklanmiyor.
+
+Yil karisikligi uyarisi: Asim Besir Basdemir'in Btrfs/performans calismalari
+yukaridaki 2023 hakkindaki kendi roportaji ve deneyim yazisinda geciyor.
+2024'e ait belirli bir hata raporu olarak dogrulanamadi; bu nedenle burada
+2024 calismasi diye sunulmuyor.
+
+Kaynaklar:
+TEKNOFEST resmi kategori ve derece listesi: https://www.teknofest.org/en/competitions/pardus-suggestion-and-bug-finding-competition/
+2024 sonuc duyurusu: https://www.teknofest.org/tr/duyurular/pardus-hata-yakalama-ve-oneri-yarismasi-kazanan-takimlar-aciklandi/
 
 2025
-1. Serhat Yapıcı
-Ne yaptı: Pardus ve TÜBİTAK yazılımlarında güvenlik analizi yaparak kritik
-güvenlik açıkları tespit ettiği ve giderilmelerine teknik katkıda bulunduğu
-kurum haberinde belirtiliyor. Açıkların teknik ayrıntıları açıklanmamış.
+Hata yakalama/oneride resmi derece listesi:
+1. Serhat Yapici - Konya Teknik Universitesi
+2. Farad-Pardus - 288 No'lu Ortaokul, Baku
+3. Inspector - Milli Savunma Universitesi, Ankara
+
+1) Serhat Yapici - birincilik
+Ticaret Bakanligi Bilgi Teknolojileri Genel Mudurlugu, Serhat Yapici'nin
+Pardus ve TUBITAK tarafindan gelistirilen yazilimlarda detayli guvenlik
+analizleri yaptigini; kritik guvenlik aciklari tespit edip giderilmelerine
+teknik katkida bulundugunu bildiriyor. Acik kaynak haber teknik aciklarin
+isimlerini, etkilenen bilesenleri veya detayli raporlarini aciklamiyor.
+Bu nedenle aciklari daha spesifik tarif etmek icin dogrulanabilir bilgi yok.
 Kaynak: https://btgm.ticaret.gov.tr/haberler/teknofest-2025te-uluslararasi-basari-serhat-yapicidan-birincilik-odulu
 
-2. Farad-Pardus (288 No'lu Ortaokul, Bakü)
-3. Inspector (Millî Savunma Üniversitesi, Ankara)
-Ne yaptıkları: Dereceler ve kurum bilgileri Pardus'un resmî haberinde var;
-bu iki başvurunun hangi hata/önerileri içerdiğine dair kamuya açık teknik
-açıklama bulamadım.
+2) Farad-Pardus ve 3) Inspector
+Pardus'un resmi haberi takim adlarini, okullarini ve derecelerini veriyor.
+Kamuya acik haberde hangi hatalari/onerileri sunduklari, kullandiklari
+yontem veya somut yama bilgisi yok; baska teknik ayrinti dogrulanamadi.
 Kaynak: https://pardus.org.tr/teknofest-2025te-pardus-standina-yogun-ilgi/
 
-2026
+2025'te iki kategoriye toplam 4.847 basvuru yapildi: 1.851 hata yakalama/
+oneri ve 2.996 gelistirme. Bu sayilar genel basvurudur, finalist sayisi degil.
+
+2026 - TEKNOFEST GUNEYDOGU
+Oneri/hata yakalama kategorisi resmi siralamasi:
 1. ThinkTank
-Ne yaptı: Takım lideri Utku Ceylan, Pardus ve ETAP'taki güvenlikle ilgili
-bileşenleri incelediklerini; kaynak kodu incelemesi, teknik test ve kanıta
-dayalı analizle zafiyetleri raporladıklarını belirtiyor. Takım içindeki diğer
-üyelerin adları ve her bir bulgunun teknik ayrıntısı bu kaynakta yok.
+2. Hata Dedektifleri
+3. Kaptan Teknoloji Takimi
+
+1) ThinkTank - birincilik
+Takim lideri Utku Ceylan'in aciklamasina gore:
+- Pardus ve ETAP ekosistemlerinin guvenlikle ilgili bilesenlerini arastirdilar.
+- Potansiyel sorunlari yalnizca yuzeysel olarak not etmek yerine kaynak kodu
+  incelemesi, teknik test ve kanita dayali analizle dogruladilar.
+- Sorunlarin kok nedenini ve guvenlik etkisini degerlendirdiklerini;
+  uygun durumlarda sorumlu bildirim ve duzeltme koordinasyonu yaptiklarini
+  belirtiyor.
+- Aciklamada spesifik acik adlari/teknik adimlari yok.
 Kaynak: https://www.linkedin.com/posts/utku-ceylan-_teknofest2026-pardus-cybersecurity-activity-7520603111019667457-P4VA
 
-2. Hata Dedektifleri
-Ne yaptılar: Türker Uysal ve Yiğit Kara, Pardus'ta tespit ettikleri güvenlik
-zafiyetlerini TÜBİTAK'a raporlayıp çözüm önerileri geliştirdi.
+2) Hata Dedektifleri - ikincilik
+- Danisman Ali Kara'nin paylasimina gore takim uyeleri Turker Uysal ve
+  Yigit Kara, Pardus'ta tespit ettikleri guvenlik zafiyetlerini TUBITAK'a
+  raporladi ve bunlara cozum onerileri gelistirdi.
+- Hangi urun/bilesen veya zafiyet turleri oldugu paylasimda aciklanmiyor.
 Kaynak: https://tr.linkedin.com/posts/alikara_teknofest2026-teknofest-pardus-activity-7506077136043200513-MHiP
 
-3. Kaptan Teknoloji Takımı
-Takım üyeleri: Egemen Ömer Yılmazer, Emre Ekici ve Doruk Ata Kabadayı;
-danışman Gamze Yelken.
-Ne yaptıkları: Okul duyurusu dereceyi ve takım üyelerini veriyor ancak
-bildirdikleri hata/önerilerin teknik içeriğini açıklamıyor.
+3) Kaptan Teknoloji Takimi - ucunculuk
+- Uyeler: Egemen Omer Yilmazer, Emre Ekici ve Doruk Ata Kabadayi.
+- Danisman: Gamze Yelken.
+- Okulun duyurusu dereceyi ve takim uyelerini dogruluyor, fakat hata/onerilerin
+  icerigini, rapor sayisini veya cozumlerini aciklamiyor.
 Kaynak: https://yahyakaptanlisesi.meb.k12.tr/icerikler/kaptanteknolojitakimimizteknofest2026da_17695121.html
 
-2026 resmî derece listesi (PDF):
+2026 resmi derece PDF'si:
 https://cdn.t3kys.com/media/uploads/2026/09/14/Fi5XrfgvoEIvNRcCzRnfGpIwjZo34HIF.pdf
+Pardus'un 2026 sonuc haberi:
+https://pardus.org.tr/pardus-teknofest-guneydoguda-ziyaretcilerle-bulustu/
+
+KISA SONUC
+Kamuya acik teknik anlatim acisindan en ayrintili ornekler 2023 finalistleri
+Mustafa Eksi (iki somut ozellik), Aliberk Sandikci (4 hata/6 onerinin test ve
+raporlama sureci) ve 2026 ThinkTank/Hata Dedektifleri (genel guvenlik analizi
+ve zafiyet raporlama sureci). Diger kazananlar icin halka acik kaynaklar
+isim/dereceyi veriyor ama her bir bulgunun teknik icerigini aciklamiyor.
